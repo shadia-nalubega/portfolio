@@ -5,6 +5,7 @@ import shadiaPhoto from './assets/shadia.png'
 import ugslImage from './assets/ugsl.png'
 import nyondoStockImage from './assets/nyondostock.png'
 import agrotrackImage from './assets/agrotrack.png'
+import farmbidImage from './assets/farmbid.png'
 
 // ============================================================
 // EXTERNAL LINKS
@@ -103,6 +104,15 @@ const projects = [
     type: 'AgriTech',
     image: agrotrackImage,
     liveUrl: null,
+  },
+  {
+    title: 'FarmBid',
+    description:
+      'A platform for farmers to list and bid on agricultural products and services.',
+    tags: ['React', 'Django REST', 'PostgreSQL'],
+    type: 'AgriTech',
+    image: farmbidImage,
+    liveUrl: 'https://farmbidafrica.bolt.host/',
   },
 ]
 
@@ -358,7 +368,7 @@ function App() {
                 <h1>
                   Building intelligent
                   <br />
-                  solutions for
+                  solutions for Businesses,
                   <span> Agriculture & Society.</span>
                 </h1>
 
