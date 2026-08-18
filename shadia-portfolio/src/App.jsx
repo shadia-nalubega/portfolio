@@ -5,7 +5,7 @@ import shadiaPhoto from './assets/shadia.png'
 import ugslImage from './assets/ugsl.png'
 import nyondoStockImage from './assets/nyondostock.png'
 import agrotrackImage from './assets/agrotrack.png'
-import farmbidImage from './assets/farmbid.png'
+import farmbidImage from './assets/farmbid.jpg'
 
 // ============================================================
 // EXTERNAL LINKS
