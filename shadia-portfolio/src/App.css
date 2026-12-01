@@ -1276,6 +1276,7 @@ a:focus-visible {
   from { background-position: 0 0; }
   to { background-position: 260px 240px; }
 }
+
 /* Default light theme */
 :root {
   --bg: #ffffff;

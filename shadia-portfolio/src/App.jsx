@@ -186,13 +186,9 @@ function App() {
   });
 
 const [darkMode, setDarkMode] = useState(() => {
-  return localStorage.getItem("theme") === "dark";
+  const savedTheme = localStorage.getItem("theme");
+  return savedTheme ? savedTheme === "dark" : true;
 });
-
-useEffect(() => {
-  document.documentElement.classList.toggle("dark", darkMode);
-  localStorage.setItem("theme", darkMode ? "dark" : "light");
-}, [darkMode]);
 
   const closeMenu = () => setMenuOpen(false);
 
