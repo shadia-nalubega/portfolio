@@ -1276,3 +1276,29 @@ a:focus-visible {
   from { background-position: 0 0; }
   to { background-position: 260px 240px; }
 }
+/* Default light theme */
+:root {
+  --bg: #ffffff;
+  --text: #222222;
+  --card-bg: #f7f7f7;
+  --border: #e5e5e5;
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--card-bg);
+  transform: rotate(12deg);
+}
