@@ -214,9 +214,6 @@ function App() {
           <a href="#journey" onClick={closeMenu}>
             Journey
           </a>
-          <a href="#contact" className="nav-contact" onClick={closeMenu}>
-            Let's talk ↗
-          </a>
           <div class="h-screen w-screen flex justify-center items-center dark:bg-gray-800">
             <button
               onclick="(() => document.body.classList.toggle('dark'))()"
@@ -242,6 +239,9 @@ function App() {
               </svg>
             </button>
           </div>
+          <a href="#contact" className="nav-contact" onClick={closeMenu}>
+            Let's talk ↗
+          </a>
         </div>
       </nav>
 
